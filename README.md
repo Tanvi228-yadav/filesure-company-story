@@ -42,4 +42,4 @@ The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the repos
 
 ## AI conversation export
 
-The assignment requires complete, unedited Markdown exports of the AI conversation. This repository does not contain a generated or reconstructed transcript; add the genuine export(s) to `ai-chats/` before submitting.
+The unedited Copilot Markdown export is in `ai-chats/filesure-company-story.md`. The original sample filing data is preserved separately in `data/filings.json`.
